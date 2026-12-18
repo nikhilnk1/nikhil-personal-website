@@ -18,44 +18,70 @@ const typeLabel: Record<string, string> = {
 };
 ---
 
-<Base title="AI & Product Leader, Advisor, Speaker & Author" description="Nikhil Kulkarni is a Sydney-based AI and product leader, startup advisor, speaker and author. Previously at Atlassian and Flipkart, working across technology, cricket and Australia–India initiatives.">
+<Base title="Nikhil Kulkarni | AI Product Leader in Sydney, ex-Atlassian" description="Nikhil Kulkarni is a Sydney-based AI product leader and founding PM lead of Atlassian's Central AI team behind Rovo. Advisor, speaker and author of My Summer of Cricket.">
 
   <script type="application/ld+json" set:html={JSON.stringify({
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Nikhil Kulkarni",
-    "url": "https://nikhilnk.com",
-    "image": "https://nikhilnk.com/images/hero-portrait.jpg",
-    "description": "Sydney-based AI and product leader, startup advisor, speaker and author. Previously at Atlassian and Flipkart.",
-    "jobTitle": "AI & Product Leader, Startup Advisor",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Sydney",
-      "addressCountry": "AU"
-    },
-    "sameAs": [
-      "https://www.linkedin.com/in/nikhilnk/",
-      "https://x.com/nikhilnk",
-      "https://instagram.com/nikhilnk1"
-    ],
-    "knowsAbout": [
-      "Artificial Intelligence",
-      "Enterprise AI",
-      "Product Management",
-      "Product Strategy",
-      "Startup Advisory",
-      "SaaS Platforms",
-      "Cricket",
-      "Australia-India Relations"
-    ],
-    "alumniOf": [
+    "@graph": [
       {
-        "@type": "Organization",
-        "name": "Atlassian"
+        "@type": "WebSite",
+        "@id": "https://nikhilnk.com/#website",
+        "url": "https://nikhilnk.com/",
+        "name": "Nikhil Kulkarni",
+        "publisher": { "@id": "https://nikhilnk.com/#person" },
+        "inLanguage": "en-AU"
       },
       {
-        "@type": "Organization",
-        "name": "Flipkart"
+        "@type": "Person",
+        "@id": "https://nikhilnk.com/#person",
+        "name": "Nikhil Kulkarni",
+        "url": "https://nikhilnk.com/",
+        "image": "https://nikhilnk.com/images/hero-portrait.jpg",
+        "description": "Sydney-based AI and product leader, startup advisor, speaker and author. Founding PM lead of Atlassian's Central AI team, which built Rovo. Previously at Flipkart.",
+        "jobTitle": "AI & Product Leader, Startup Advisor",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Sydney",
+          "addressRegion": "NSW",
+          "addressCountry": "AU"
+        },
+        "worksFor": {
+          "@type": "SportsOrganization",
+          "name": "Amsterdam Flames",
+          "url": "https://amsterdamflames.com/"
+        },
+        "alumniOf": [
+          { "@type": "Organization", "name": "Atlassian", "url": "https://www.atlassian.com/" },
+          { "@type": "Organization", "name": "Flipkart", "url": "https://www.flipkart.com/" }
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/nikhilnk/",
+          "https://x.com/nikhilnk",
+          "https://www.instagram.com/nikhilnk1/"
+        ],
+        "knowsAbout": [
+          "Artificial Intelligence",
+          "Enterprise AI",
+          "AI Agents",
+          "Product Management",
+          "Product Strategy",
+          "Startup Advisory",
+          "SaaS Platforms",
+          "Cricket",
+          "Australia-India Relations"
+        ]
+      },
+      {
+        "@type": "Book",
+        "@id": "https://nikhilnk.com/my-summer-of-cricket/#book",
+        "name": "My Summer of Cricket",
+        "url": "https://nikhilnk.com/my-summer-of-cricket/",
+        "author": { "@id": "https://nikhilnk.com/#person" },
+        "genre": ["Memoir", "Sport", "Cricket"],
+        "publisher": [
+          { "@type": "Organization", "name": "Hembury Books" },
+          { "@type": "Organization", "name": "Notion Press" }
+        ]
       }
     ]
   })} />
@@ -73,9 +99,9 @@ const typeLabel: Record<string, string> = {
 
   <div class="bio">
     <p class="bio-lead">I create impact at the intersection of <em class="bio-accent">technology</em>, <em class="bio-accent">community</em>, and <em class="bio-accent">creativity</em>.</p>
-    <p>I'm passionate about using technology for positive impact. I bring nearly two decades of technology leadership experience across Australia and India, with senior roles at <a href="/atlassian">Atlassian</a> in Australia and <a href="/flipkart">Flipkart</a> in India. Most recently, as Head of Digital and Technology at <a href="https://amsterdamflames.com/" target="_blank" rel="noopener">Amsterdam Flames</a>, a new European T20 cricket franchise, I built the entire digital and technology foundation for Season 1 — website, membership platform, merchandise store, and fan engagement tools — with AI as a genuine building partner throughout. Before that, as founding Product Lead in Atlassian's Central AI team, I played a key role in launching Rovo, Atlassian's AI product, and taking it to enterprise customers at scale. With AI in particular, I think deeply about where it creates genuine value and how to keep the human element strong.</p>
-    <p>I strongly believe in paying it forward and bring impactful community leadership experience, currently <a href="/australia-india">bridging Australia and India</a> across technology, talent, and culture. My work has been recognised through awards and leadership programs in both countries. I am an Ambassador of <a href="/lbw-trust">The LBW Trust</a>, a cricket-based charity, and a former part-time Fellow at <a href="/ispirit">iSPIRT</a>, the think tank behind India's Digital Public Infrastructure.</p>
-    <p>A curious creative at heart, my creative pursuits energise me as much as my professional ones. My book, <a href="/my-summer-of-cricket"><em>My Summer of Cricket</em></a>, has received widespread coverage and acclaim across the cricketing world. My <a href="/op-ed-and-media-commentary">opinion pieces</a> on sport, technology, and culture have appeared in The Sydney Morning Herald, The Australian Financial Review, and other major outlets. I enjoy trivia and have been on prestigious quiz shows like Mastermind and University Challenge.</p>
+    <p>I'm passionate about using technology for positive impact. I bring nearly two decades of technology leadership experience across Australia and India, with senior roles at <a href="/atlassian/">Atlassian</a> in Australia and <a href="/flipkart/">Flipkart</a> in India. Most recently, as Head of Digital and Technology at <a href="https://amsterdamflames.com/" target="_blank" rel="noopener">Amsterdam Flames</a>, a new European T20 cricket franchise, I built the entire digital and technology foundation for Season 1 — website, membership platform, merchandise store, and fan engagement tools — with AI as a genuine building partner throughout. Before that, as founding Product Lead in Atlassian's Central AI team, I played a key role in launching Rovo, Atlassian's AI product, and taking it to enterprise customers at scale. With AI in particular, I think deeply about where it creates genuine value and how to keep the human element strong.</p>
+    <p>I strongly believe in paying it forward and bring impactful community leadership experience, currently <a href="/australia-india/">bridging Australia and India</a> across technology, talent, and culture. My work has been recognised through awards and leadership programs in both countries. I am an Ambassador of <a href="/lbw-trust/">The LBW Trust</a>, a cricket-based charity, and a former part-time Fellow at <a href="/ispirit/">iSPIRT</a>, the think tank behind India's Digital Public Infrastructure.</p>
+    <p>A curious creative at heart, my creative pursuits energise me as much as my professional ones. My book, <a href="/my-summer-of-cricket/"><em>My Summer of Cricket</em></a>, has received widespread coverage and acclaim across the cricketing world. My <a href="/op-ed-and-media-commentary/">opinion pieces</a> on sport, technology, and culture have appeared in The Sydney Morning Herald, The Australian Financial Review, and other major outlets. I enjoy trivia and have been on prestigious quiz shows like Mastermind and University Challenge.</p>
   </div>
 
   <section class="highlights">

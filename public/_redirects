@@ -1,2 +1,14 @@
-/writing /op-ed-and-media-commentary 301
-/book /my-summer-of-cricket 301
+# Cloudflare Pages redirects for nikhilnk.com
+# Goes in /public so Astro copies it to the build root.
+#
+# Old addresses from earlier versions of the site that Google still crawls.
+# Each one points to the page that now covers the same thing.
+
+/passion-interests/          /about/                  301
+/passion-interests           /about/                  301
+/book-my-summer-of-cricket/  /my-summer-of-cricket/   301
+/book-my-summer-of-cricket   /my-summer-of-cricket/   301
+/tag/speaking/               /speaking/               301
+/tag/speaking                /speaking/               301
+/writing                     /op-ed-and-media-commentary/ 301
+/book                        /my-summer-of-cricket/   301

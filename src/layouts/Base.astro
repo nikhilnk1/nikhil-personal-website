@@ -4,9 +4,15 @@ import { navItems } from '../data/nav';
 interface Props {
   title: string;
   description?: string;
+  noindex?: boolean;
+  noCanonical?: boolean;
 }
 
-const { title, description = "Sydney-based technology leader, author, and community builder." } = Astro.props;
+const { title, description = "Sydney-based technology leader, author, and community builder.", noindex = false, noCanonical = false } = Astro.props;
+
+const pageTitle = title.includes('Nikhil Kulkarni') ? title : `${title} | Nikhil Kulkarni`;
+const path = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
+const canonical = new URL(path, 'https://nikhilnk.com').href;
 ---
 
 <!doctype html>
@@ -15,7 +21,19 @@ const { title, description = "Sydney-based technology leader, author, and commun
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content={description} />
-    <title>{title} | Nikhil Kulkarni</title>
+    <title>{pageTitle}</title>
+    {noindex && <meta name="robots" content="noindex" />}
+    {!noCanonical && <link rel="canonical" href={canonical} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nikhil Kulkarni" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    {!noCanonical && <meta property="og:url" content={canonical} />}
+    <meta property="og:image" content="https://nikhilnk.com/images/hero-portrait.jpg" />
+    <meta property="og:locale" content="en_AU" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@nikhilnk" />
+    <meta name="twitter:creator" content="@nikhilnk" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -42,7 +60,7 @@ const { title, description = "Sydney-based technology leader, author, and commun
               </ul>
             </li>
           ))}
-          <li><a href="/contact" class="contact-link">Contact Nikhil</a></li>
+          <li><a href="/contact/" class="contact-link">Contact Nikhil</a></li>
         </ul>
       </nav>
     </header>
@@ -63,7 +81,7 @@ const { title, description = "Sydney-based technology leader, author, and commun
         ))}
         <div class="footer-col">
           <span class="footer-col-heading">Contact</span>
-          <a href="/contact">Get in touch</a>
+          <a href="/contact/">Get in touch</a>
         </div>
       </nav>
       <div class="footer-bottom">

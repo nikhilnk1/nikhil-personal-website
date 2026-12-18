@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base
+  title="Page not found"
+  description="This page has moved. Find Nikhil Kulkarni's work on AI, cricket and Australia-India here."
+  noCanonical={true}
+>
+  <section class="not-found">
+    <h1>This page has moved on.</h1>
+    <p>
+      You've probably followed a link to an older version of this site.
+      Most of what lived here is now on one of these pages.
+    </p>
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/about/">About me</a></li>
+      <li><a href="/my-summer-of-cricket/">My Summer of Cricket</a></li>
+      <li><a href="/speaking/">Speaking</a></li>
+      <li><a href="/op-ed-and-media-commentary/">Op-eds and commentary</a></li>
+      <li><a href="/contact/">Get in touch</a></li>
+    </ul>
+  </section>
+</Base>
+
+<style>
+  .not-found {
+    max-width: 640px;
+    margin: 4rem auto;
+    padding: 0 1.5rem;
+  }
+</style>
