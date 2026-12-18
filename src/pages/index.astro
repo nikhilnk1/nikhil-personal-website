@@ -36,7 +36,7 @@ const typeLabel: Record<string, string> = {
         "@id": "https://nikhilnk.com/#person",
         "name": "Nikhil Kulkarni",
         "url": "https://nikhilnk.com/",
-        "image": "https://nikhilnk.com/images/hero-portrait.jpg",
+        "image": "https://nikhilnk.com/images/og-nikhil.jpg",
         "description": "Sydney-based AI and product leader, startup advisor, speaker and author. Founding PM lead of Atlassian's Central AI team, which built Rovo. Previously at Flipkart.",
         "jobTitle": "AI & Product Leader, Startup Advisor",
         "address": {
@@ -123,11 +123,11 @@ const typeLabel: Record<string, string> = {
             item.data.url
               ? <a href={item.data.url} target="_blank" rel="noopener" class="highlight-img-link">
                   <div class="highlight-img-wrap">
-                    <img src={item.data.image} alt="" class="highlight-img" loading="lazy" style={item.data.imagePosition ? `object-position: ${item.data.imagePosition}` : undefined} />
+                    <img src={item.data.image} alt={item.data.imageAlt || ""} class="highlight-img" loading="lazy" style={item.data.imagePosition ? `object-position: ${item.data.imagePosition}` : undefined} />
                   </div>
                 </a>
               : <div class="highlight-img-wrap">
-                  <img src={item.data.image} alt="" class="highlight-img" loading="lazy" style={item.data.imagePosition ? `object-position: ${item.data.imagePosition}` : undefined} />
+                  <img src={item.data.image} alt={item.data.imageAlt || ""} class="highlight-img" loading="lazy" style={item.data.imagePosition ? `object-position: ${item.data.imagePosition}` : undefined} />
                 </div>
           )}
           <div class="highlight-body">
